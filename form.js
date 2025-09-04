@@ -77,12 +77,12 @@ form.addEventListener("submit", function (event) {
 
   let hasError = false;
 
-  if (!/^[A-Za-zА-Яа-я]+$/.test(firstName.value.trim())) {
+  if (!/^[A-Za-z]+$/.test(firstName.value.trim())) {
     firstNameError.textContent = "Ismda faqat harflar bo'lishi kerak!";
     firstName.classList.add("error");
     hasError = true;
   }
-  if (!/^[A-Za-zА-Яа-я]+$/.test(lastName.value.trim())) {
+  if (!/^[A-Za-z]+$/.test(lastName.value.trim())) {
     lastNameError.textContent = "Familiyada faqat harflar bo'lishi kerak!";
     lastName.classList.add("error");
     hasError = true;
