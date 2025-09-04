@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ro'yxatdan o'tish</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <form id="Signup" class="form-group">
+      <h2>Ro'yxatdan o'tish</h2>
+
+      <label for="firstName">Ism</label>
+      <input type="text" id="firstName" name="firstName">
+      <div class="error-message" id="firstNameError"></div>
+
+      <label for="lastName">Familiya</label>
+      <input type="text" id="lastName" name="lastName">
+      <div class="error-message" id="lastNameError"></div>
+
+      <label for="email">Email</label>
+      <input type="text" id="email" name="email">
+      <div class="error-message" id="emailError"></div>
+
+      <label for="password">Parol</label>
+      <input type="password" id="password" name="password">
+      <div class="error-message" id="passwordError"></div>
+
+      <label for="ConfirmationPassword">Parolni tasdiqlash</label>
+      <input type="password" id="ConfirmationPassword" name="ConfirmationPassword">
+      <div class="error-message" id="confirmationError"></div>
+
+      <button type="submit">Yuborish</button>
+    </form>
+  </div>
+
+  <script src="form.js"></script>
+</body>
+</html>
